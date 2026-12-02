@@ -18,7 +18,8 @@ html * {
  * GLOBAL STYLES
  *********************************************/
 :root {
-	--accent: #e0aa38;
+	--accent: rgb(224, 170, 56);
+	--highlight-bg: rgba(224, 170, 56, 0.5);
 	--r-background-color: #fffaef;
 	--r-main-font: "Encode Sans", serif;
 	--r-main-font-size: 30px;
@@ -439,8 +440,18 @@ hr {
 	align-items: end;
 }
 
-.opp-table {
+.opp-table,
+.small-table-text {
 	font-size: 80%;
+}
+
+.highlight-cell {
+	background-color: var(--highlight-bg);
+}
+
+.header-column tr td:first-child,
+.header-column th td:first-child {
+	font-weight: bold;
 }
 
 figure > img {

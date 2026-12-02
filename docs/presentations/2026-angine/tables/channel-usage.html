@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="../../styles/solarized-custom.css">
+  <style>
+    body {
+      margin: 0;
+      padding: 0.5em;
+      font-family: var(--r-main-font, sans-serif);
+      font-size: 0.85rem;
+      background: transparent;
+      color: var(--r-main-color, #553819);
+    }
+    table {
+      width: 100%;
+      table-layout: fixed;
+      border-collapse: collapse;
+    }
+    th, td {
+      padding: 0.3em 0.5em;
+      vertical-align: middle;
+      border: 1px solid #ccc;
+    }
+    th {
+      background-color: var(--r-main-color, #553819);
+      color: var(--r-background-color, #fffaef);
+      font-weight: bold;
+      text-align: center;
+    }
+    td:first-child {
+      text-align: right;
+      font-weight: bold;
+      width: 10%;
+    }
+    .highlight {
+      background-color: var(--highlight-bg, rgba(224,170,56,0.4));
+    }
+    tr.psg-border {
+      border-bottom: 2px solid var(--r-main-color, #553819);
+    }
+  </style>
+</head>
+<body>
+<table>
+  <thead>
+    <tr>
+      <th style="width:10%"></th>
+      <th style="width:17%">A</th>
+      <th style="width:27%">B</th>
+      <th style="width:17%">A2</th>
+      <th style="width:27%">B3</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td class="highlight">PSG 1</td>
+      <td>beep</td>
+      <td class="highlight">synth lead</td>
+      <td>beep</td>
+      <td class="highlight">synth lead</td>
+    </tr>
+    <tr>
+      <td class="highlight">PSG 2</td>
+      <td>clipped beep</td>
+      <td class="highlight">synth lead, detune/echo</td>
+      <td>clipped beep</td>
+      <td class="highlight">synth lead, detune/echo</td>
+    </tr>
+    <tr>
+      <td>PSG 3</td>
+      <td>———</td>
+      <td>———</td>
+      <td>———</td>
+      <td>———</td>
+    </tr>
+    <tr class="psg-border">
+      <td>PSG 4</td>
+      <td>hi hat</td>
+      <td>hi hat</td>
+      <td>hi hat</td>
+      <td>hi hat</td>
+    </tr>
+    <tr>
+      <td>YM 1</td>
+      <td>bass</td>
+      <td>bass</td>
+      <td>bass</td>
+      <td>bass</td>
+    </tr>
+    <tr>
+      <td class="highlight">YM 2</td>
+      <td>synth pad</td>
+      <td class="highlight">synth lead</td>
+      <td>synth pad</td>
+      <td class="highlight">synth lead</td>
+    </tr>
+    <tr>
+      <td>YM 3</td>
+      <td>trombone</td>
+      <td>trombone</td>
+      <td>trombone</td>
+      <td>trombone</td>
+    </tr>
+    <tr>
+      <td>YM 4</td>
+      <td>strings pad</td>
+      <td>harp</td>
+      <td>strings pad</td>
+      <td>harp</td>
+    </tr>
+    <tr>
+      <td>YM 5</td>
+      <td>strings pad</td>
+      <td>harp (echo)</td>
+      <td>strings pad</td>
+      <td>harp (echo)</td>
+    </tr>
+    <tr>
+      <td>YM 6</td>
+      <td>samples</td>
+      <td>samples</td>
+      <td>samples</td>
+      <td>samples</td>
+    </tr>
+  </tbody>
+</table>
+</body>
+</html>
