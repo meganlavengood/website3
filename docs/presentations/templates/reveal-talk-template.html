@@ -44,6 +44,12 @@
         });
       }
     });
+    document.querySelectorAll('.reveal .slides section img').forEach(img => {
+      img.classList.add('r-frame');
+      img.setAttribute('data-preview-image', '');
+      img.setAttribute('data-preview-fit', 'contain');
+    });
+    Reveal.sync();
   </script>
 </body>
 

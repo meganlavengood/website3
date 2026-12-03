@@ -440,6 +440,12 @@ hr {
 	align-items: end;
 }
 
+.reveal table th {
+	background-color: var(--r-main-color, #553819);
+	color: var(--r-background-color, #fffaef);
+	text-align: center;
+}
+
 .opp-table,
 .small-table-text {
 	font-size: 80%;
@@ -454,7 +460,7 @@ hr {
 	font-weight: bold;
 }
 
-figure > img {
+.reveal figure > img {
 	margin-bottom: 0;
 }
 

@@ -3,7 +3,7 @@
 
 <head>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="stylesheet" href="https://unpkg.com/reveal.js/dist/reveal.css" />
+  <link rel="stylesheet" href="../libs/reveal.js/6.0.2/reveal.css" />
   <!-- <link rel="stylesheet" href="https://unpkg.com/reveal.js/dist/theme/solarized.css" /> -->
   <link rel="stylesheet" href="../styles/solarized-custom.css">
   <link rel="icon" type="image/x-icon" href="/docs/ml-icon.png">
@@ -17,17 +17,21 @@
 <body>
   <div class="reveal">
     <div class="slides">
-      <section data-markdown="slides.md" data-separator="^\n---\n" data-separator-vertical="^\n--\n" data-separator-notes="^Note:">
-      </section>
+      <section data-markdown="slides-intro.md" data-separator="^\n---\n" data-separator-vertical="^\n--\n" data-separator-notes="^Note:"></section>
+      <section data-markdown="slides-vgm.md" data-separator="^\n---\n" data-separator-vertical="^\n--\n" data-separator-notes="^Note:"></section>
+      <section data-markdown="slides-909.md" data-separator="^\n---\n" data-separator-vertical="^\n--\n" data-separator-notes="^Note:"></section>
+      <section data-markdown="slides-angine.md" data-separator="^\n---\n" data-separator-vertical="^\n--\n" data-separator-notes="^Note:"></section>
+      <section data-markdown="slides-conclusion.md" data-separator="^\n---\n" data-separator-vertical="^\n--\n" data-separator-notes="^Note:"></section>
     </div>
   </div>
-  <script src="https://unpkg.com/reveal.js/dist/reveal.js"></script>
-  <script src="https://unpkg.com/reveal.js/dist/plugin/markdown.js"></script>
-  <script src="https://unpkg.com/reveal.js/dist/plugin/notes.js"></script>
+  <script src="../libs/reveal.js/6.0.2/reveal.js"></script>
+  <script src="../libs/reveal.js/6.0.2/plugin/markdown/markdown.js"></script>
+  <script src="../libs/reveal.js/6.0.2/plugin/notes/notes.js"></script>
   <script>
     const isMobile = window.matchMedia('(hover: none) and (pointer: coarse)').matches;
     Reveal.initialize({
       keyboard: {
+        // play media with spacebar
         32: () => {
           var currentSlide = Reveal.getCurrentSlide();
           var currentMedia = currentSlide.getElementsByTagName("video")[0]
@@ -50,6 +54,7 @@
       autoAnimateUnmatched: false,
     });
     Reveal.on('ready', () => {
+      // auto-animate all headings (unless on mobile—mobile was buggy)
       if (!isMobile) {
         document.querySelectorAll('.reveal .slides section').forEach(section => {
           if (section.querySelector('h1, h2, h3, h4, h5, h6')) {
@@ -57,6 +62,17 @@
           }
         });
       }
+      // add lightbox to all images, and let lightbox images take up the screen
+      document.querySelectorAll('.reveal .slides section img').forEach(img => {
+        // img.classList.add('r-frame');
+        img.setAttribute('data-preview-image', '');
+        img.setAttribute('data-preview-fit', 'contain');
+      });
+      // lower the volume on certain videos
+      ['sonic-psg-1-mono-n.mov', 'sonic-psg-2-mono-n.mov'].forEach(filename => {
+        document.querySelectorAll(`video[src*="${filename}"]`).forEach(v => v.volume = 0.7);
+      });
+      Reveal.sync();
     });
   </script>
 </body>

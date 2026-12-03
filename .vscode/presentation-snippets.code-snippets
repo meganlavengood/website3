@@ -8,41 +8,60 @@
 	// Example:
 	"Add fragment code": {
 		"prefix": "-frag",
-		"body": ["<!-- .element: class=\"fragment\" data-fragment-index=\"$1\" -->"],
-		"description": "Add revealjs comment to create fragments"
+		"body": [
+			"<!-- .element: class=\"fragment\" data-fragment-index=\"$1\" -->",
+		],
+		"description": "Add revealjs comment to create fragments",
 	},
 
 	"fit-text": {
 		"prefix": "-fit",
 		"body": ["<!-- .element: class=\"r-fit-text\" -->"],
-		"description": "fit text to single line"
+		"description": "fit text to single line",
 	},
 
 	"class": {
 		"prefix": "-class",
 		"body": ["<!-- .element: class=\"$1\" -->"],
-		"description": "add a class to this element"
+		"description": "add a class to this element",
 	},
 
 	"float the image": {
 		"prefix": "-float",
-		"body": ["<div style=\"float: right; width:30%;\">", "<img class=\"r-frame\" src=\"$1\">", "</div>", "<div style=\"width:70%;\">", "<section data-markdown>", "<textarea data-template>", "$2", "</textarea>", "</section>", "</div>"],
-		"description": "Float an image and add text in Markdown"
+		"body": [
+			"<div style=\"float: right; width:30%;\">",
+			"<img class=\"r-frame\" src=\"$1\">",
+			"</div>",
+			"<div style=\"width:70%;\">",
+			"<section data-markdown>",
+			"<textarea data-template>",
+			"$2",
+			"</textarea>",
+			"</section>",
+			"</div>",
+		],
+		"description": "Float an image and add text in Markdown",
 	},
 
 	"auto animate": {
 		"prefix": "-animate",
 		"body": "<!-- .element: data-auto-animate=\"true\" -->",
-		"description": "Apply to both slides to auto-animate between them"
+		"description": "Apply to both slides to auto-animate between them",
 	},
 
-	"new listing on website": {
-		"prefix": "-list-pres",
-		"body": ["<div>", "<h3><a href=\"${1:html file}.html\">${2:title}</a></h3>", "<p class=\"d-inline-flex gap-1\">", "<button class=\"btn btn-secondary btn-sm\" type=\"button\" data-bs-toggle=\"collapse\" data-bs-target=\"#abstract-$1\" aria-expanded=\"false\" aria-controls=\"abstract-$1\">", "<i class=\"fa-solid fa-circle-info\"></i> More info", "</button>", "</p>", "<div class=\"collapse\" id=\"abstract-$1\">", "<div class=\"card\">", "<div class=\"card-body\">", "<h5 class=\"card-title\">Abstract</h5>", "<p class=\"card-text\">${3:abstract}</p>", "</div>", "<div class=\"card-footer\"><small class=\"text-body-secondary\">${4:where presented}</small></div>", "</div>", "</div>", "</div>"]
-	},
 	"pres-note": {
 		"prefix": "-note",
 		"body": ["<aside class=\"notes\" data-markdown>", "$1", "</aside>"],
-		"description": "add presenter note"
-	}
+		"description": "add presenter note",
+	},
+	"row": {
+		"prefix": "-row",
+		"body": [
+			"<div class=\"container\">",
+			"<div class=\"col\"><img src=\"img/${1:image1}\" alt=\"${2:Alt text 1}\"></div>",
+			"<div class=\"col\"><img src=\"img/${3:image2}\" alt=\"${4:Alt text 2}\"></div>",
+			"</div>",
+		],
+		"description": "Two-column image container",
+	},
 }
