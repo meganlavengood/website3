@@ -79,11 +79,9 @@ Source: Ottavioli (2026) <!-- .element: style="text-align:right;"  -->
 
 ### Loop-based affordances
 
-Loop pedals allow performers to record and loop clips of their playing; multiple loops get layered to assemble complex textures.
-
-But compositions are then tethered to the looping patterns.
-
-Angine de Poitrine creates interesting songs within the loops through **metric recontextualization**, enabled through their use of odd/mixed meters and their live drumming.
+- Loop pedals afford their complex textures
+- Compositions are then tethered to the looping patterns—could feel boring
+- **Metric recontextualization** via live drumming combats this
 
 --
 

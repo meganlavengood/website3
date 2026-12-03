@@ -50,19 +50,22 @@ permalink: /research/
 </p>
 
 {% assign featured = '' | split: '' %}
-{% for type in site.data['cv-all'].pubs.types %}
-	{% for entry in type[1].entries %}
-		{% if entry['featured-research'] %}
-			{% assign featured = featured | push: entry %}
-		{% endif %}
-	{% endfor %}
-{% endfor %}
-{% for type in site.data['cv-all'].conf.types %}
-	{% for entry in type[1].entries %}
-		{% if entry['featured-research'] %}
-			{% assign featured = featured | push: entry %}
-		{% endif %}
-	{% endfor %}
+{% for category in site.data['cv-all'] %}
+	{% if category[1].types %}
+		{% for type in category[1].types %}
+			{% for entry in type[1].entries %}
+				{% if entry['featured-research'] %}
+					{% assign featured = featured | push: entry %}
+				{% endif %}
+			{% endfor %}
+		{% endfor %}
+	{% elsif category[1].entries %}
+		{% for entry in category[1].entries %}
+			{% if entry['featured-research'] %}
+				{% assign featured = featured | push: entry %}
+			{% endif %}
+		{% endfor %}
+	{% endif %}
 {% endfor %}
 {% assign featured = featured | sort: 'year' | reverse %}
 

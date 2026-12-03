@@ -11,22 +11,6 @@
       overflow-y: auto;
     }
 
-    .mermaid svg {
-      width: 100% !important;
-      height: auto !important;
-      max-width: none !important;
-    }
-
-    .mermaid svg .flowchart-link,
-    .mermaid svg .edge-path {
-      stroke-width: 3px !important;
-    }
-
-    .mermaid svg marker path {
-      transform: scale(2);
-      transform-origin: center;
-    }
-
     .mermaid p {
       font-size: 3rem;
     }
@@ -64,8 +48,8 @@
 
     subgraph Guitars
     direction LR
-    gtr
     bass
+    gtr
     end
 
 
@@ -75,16 +59,16 @@
     gtr-amp
     end
 
-    bass --> loops
+    bass -.-> loops
 
     gtr --> vol --> tun --> ring --> fx --> split
 
     split -->|gtr| DI1 -->|gtr| gtr-amp
     split -->|gtr| loops
 
-    loops -->|𝄆bass𝄇| DI1 -->|𝄆bass𝄇| bass-amp
     loops -->|𝄆gtr𝄇| DI2 -->|𝄆gtr𝄇| gtr-amp
-    loops -->|click| DI2 -->|click| clk
+    loops ==>|click| DI2 ==>|click| clk
+    loops -.->|𝄆bass𝄇| DI1 -.->|𝄆bass𝄇| bass-amp
 
     ring-peds --> ring
     AB --> loops

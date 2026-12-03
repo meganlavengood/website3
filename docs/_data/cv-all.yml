@@ -213,14 +213,16 @@ awards:
 invited:
   heading: Invited Talks
   entries:
-    - title: TBD
-      year: 2026
-      details: SoundSpace Institute Speaker Series, University of Rochester. Rochester, NY. December 4, 2026.
-    - title: "Analyzing Musical Instruments"
+    - title: "Analyzing Musical Instruments as Music Theory"
       year: 2026
       details:
-        Theory Colloquium, Eastman School of Music. Rochester, NY. December 4, 2026.<br/>
+        Theory Colloquium, Eastman School of Music and SoundSpace Institute Speaker Series, University of Rochester. Rochester, NY. December 4, 2026.<br/>
         Distinguished Lecturers in Music Theory series at Michigan State University. East Lansing, MI. October 1, 2026.
+      url: /presentations/2026-angine
+      featured-research: true
+      img: angine.jpg
+      alt: Khn de Poitrine
+      credit: <a href="https://commons.wikimedia.org/wiki/File:Angine_de_Poitrine_in_May_2026_at_the_Great_Escape_60.jpg">p_a_h</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a>, via Wikimedia Commons
     - title: "I Want It That Way: Good Practices for Pop Music Pedagogy"
       year: 2024
       details: Lecture within a mini-residency, Music Scholars Series, Utah State University. Logan, UT. April 3–6.
@@ -266,7 +268,6 @@ conf:
           img: tops.jpg
           alt: Origami-shaped metal sculptures
           credit: <a href="https://commons.wikimedia.org/wiki/File:Metal_clay_origami.jpg">Tyler Spaeth</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>, via Wikimedia Commons
-
         - title: "Layers of Meaning: Teaching Instrumentation and Texture"
           year: 2024
           note: Keynote lecture.
