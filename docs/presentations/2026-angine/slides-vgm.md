@@ -145,6 +145,8 @@ Composers' negotiation of affordances could indicate priorities or values, e.g.:
 
 --
 
+<!-- .slide: data-background-color="#fbdac1" -->
+
 ## Affordances in Video Game Music
 
 Early video game consoles have concrete technological limitations that composers had to work within.

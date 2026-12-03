@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <style>
+    body {
+      margin: 0;
+      background: #fffaef;
+      overflow-x: hidden;
+      overflow-y: auto;
+    }
+
+    .mermaid svg {
+      width: 100% !important;
+      height: auto !important;
+      max-width: none !important;
+    }
+
+    .mermaid svg .flowchart-link,
+    .mermaid svg .edge-path {
+      stroke-width: 3px !important;
+    }
+
+    .mermaid svg marker path {
+      transform: scale(2);
+      transform-origin: center;
+    }
+
+    .mermaid p {
+      font-size: 3rem;
+    }
+
+  </style>
+</head>
+
+<body>
+  <pre class="mermaid">
+    flowchart LR
+    classDef touch fill:#e0aa38,stroke:#553819,color:#553819
+
+    %% --- Nodes ---
+
+    gtr([Guitar]):::touch
+    bass([Bass]):::touch
+
+    bass-amp([Bass Amp])
+    gtr-amp([Guitar Amp])
+
+    vol{{Volume}}:::touch
+    ring{{Ring modulator}}:::touch
+    ring-peds[4</br>pedals</br>for ring]:::touch
+    AB[A/B</br>switch]:::touch
+    loops[(𝄆Loop</br>station𝄇)]:::touch
+    fx{{6</br>additional</br>fx pedals}}:::touch
+
+    tun[Tuner]
+    DI1[transformer]
+    DI2[transformer]
+    split{Splitter}
+    clk([click out])
+
+    %% --- Connections ---
+
+    subgraph Guitars
+    direction LR
+    gtr
+    bass
+    end
+
+
+    subgraph Amps
+    direction LR
+    bass-amp
+    gtr-amp
+    end
+
+    bass --> loops
+
+    gtr --> vol --> tun --> ring --> fx --> split
+
+    split -->|gtr| DI1 -->|gtr| gtr-amp
+    split -->|gtr| loops
+
+    loops -->|𝄆bass𝄇| DI1 -->|𝄆bass𝄇| bass-amp
+    loops -->|𝄆gtr𝄇| DI2 -->|𝄆gtr𝄇| gtr-amp
+    loops -->|click| DI2 -->|click| clk
+
+    ring-peds --> ring
+    AB --> loops
+
+  </pre>
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@12/dist/mermaid.min.js"></script>
+  <script>mermaid.initialize({ startOnLoad: true });</script>
+</body>
+
+</html>

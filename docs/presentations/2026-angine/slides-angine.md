@@ -37,21 +37,43 @@ Note: Similar to the 909 workout, full texture is enabled through looping, which
 
 ### Performance-based affordances
 
+| **Component**        | **Opportunity**                                 | **Limitation**                      |
+| -------------------- | ----------------------------------------------- | ----------------------------------- |
+| **Costumes**         | Obscured identity loosens audience expectations | Difficult to see                    |
+| **“Alien” language** | No effort on lyrics                             | No opportunity for catchy lyrics    |
+| **Duo**              | Easier communication and coordination           | Difficulty creating fuller textures |
+
 --
 
 ## Angine de Poitrine
 
 ### Rig-based affordances
 
+| **Component**               | **Opportunity**                       | **Limitation**                                                     |
+| --------------------------- | ------------------------------------- | ------------------------------------------------------------------ |
+| **FX pedals**               | Timbre shifts                         | Available to guitar only                                           |
+| **Click track**             | Coordination                          | Conformity to a rigid tempo                                        |
+| **Double&nbsp;necks**       | Quick switching between insts.        | Heavy and hard to balance                                          |
+| **24&#8209;TET&nbsp;inst.** | Quarter tones                         | Difficult to play vs. 12-TET                                       |
+| **Loop pedal**              | One musician can build thick textures | Must play precisely when recording; difficult to adjust on the fly |
+
 --
 
-### Khn de Poitrine's "rig"
+<!-- .slide: data-background-color="white" data-background-image="img/khn-rig.jpg" data-background-size="contain" class="slide-top"-->
 
-![Khn de Poitrine's rig](img/khn-rig.jpg)
-
-Source: Ottavioli (2026)
+Source: Ottavioli (2026) <!-- .element: style="text-align:right;"  -->
 
 --
+
+## Angine de Poitrine
+
+### Rig-based affordances
+
+<iframe src="rig-diagram.html" style="width:100%;height:55vh;border:none;overflow:auto;"></iframe>
+
+--
+
+<!-- .slide: data-background-color="#fbdac1" -->
 
 ## Angine de Poitrine
 
@@ -78,8 +100,6 @@ Note: This is in 7. Listen and find what you think is the downbeat. When I signa
 ![Fabienk opening section notation](img/fabienk-notation-1.png)
 
 <audio src="media/angine-fabienk-intro-n.wav" controls></audio>
-
-Note: MuseScore 4 doesn't have a nice graphic-export tool the way 3 did, so I've been reduced to taking screenshots.
 
 --
 

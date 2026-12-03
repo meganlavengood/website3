@@ -3,5 +3,6 @@
 		"cv.html": "liquid",
 		"cv.yml": "yaml",
 		"research.html": "liquid"
-	}
+	},
+	"markdown.preview.scrollEditorWithPreview": false
 }

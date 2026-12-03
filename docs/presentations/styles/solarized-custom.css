@@ -40,7 +40,7 @@ html * {
 	--r-heading3-size: 1.55em;
 	--r-heading4-size: 1em;
 	--r-code-font: monospace;
-	--r-link-color: #730071;
+	--r-link-color: #bc94bb;
 	--r-link-color-dark: #410040;
 	--r-link-color-hover: #e000dd;
 	--r-selection-background-color: #d33682;
@@ -438,6 +438,10 @@ hr {
 
 .align-items-end {
 	align-items: end;
+}
+
+.slide-top {
+	top: 0 !important;
 }
 
 .reveal table th {

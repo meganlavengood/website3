@@ -43,6 +43,13 @@
           }
         });
       }
+      // == prefix on a table cell adds highlight-cell class
+      document.querySelectorAll('.reveal table td, .reveal table th').forEach(cell => {
+        if (cell.textContent.trimStart().startsWith('==')) {
+          cell.classList.add('highlight-cell');
+          cell.innerHTML = cell.innerHTML.replace('==', '');
+        }
+      });
     });
     document.querySelectorAll('.reveal .slides section img').forEach(img => {
       img.classList.add('r-frame');
