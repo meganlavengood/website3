@@ -76,6 +76,14 @@
           cell.innerHTML = cell.innerHTML.replace('==', '');
         }
       });
+      // swap background video for YouTube embed when not serving locally
+      const isLocal = ['localhost', '127.0.0.1', ''].includes(window.location.hostname);
+      if (!isLocal) {
+        document.querySelectorAll('[data-yt-fallback]').forEach(slide => {
+          slide.dataset.backgroundIframe = slide.dataset.ytFallback;
+          delete slide.dataset.backgroundVideo;
+        });
+      }
       // lower the volume on certain videos
       ['sonic-psg-1-mono-n.mov', 'sonic-psg-2-mono-n.mov'].forEach(filename => {
         document.querySelectorAll(`video[src*="${filename}"]`).forEach(v => v.volume = 0.7);

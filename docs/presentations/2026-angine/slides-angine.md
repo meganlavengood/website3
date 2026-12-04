@@ -9,7 +9,7 @@ Note: In many ways, their sound is familiar, even traditional: guitar distortion
 
 --
 
-<!-- .slide: data-background-video="media/angine-fabienk-n.mp4" -->
+<!-- .slide: data-background-video="media/angine-fabienk-n.mp4" data-yt-fallback="https://www.youtube.com/embed/pRgHYWOtqqc?autoplay=1&mute=1" -->
 
 --
 
