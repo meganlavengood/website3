@@ -40,7 +40,7 @@ html * {
 	--r-heading3-size: 1.55em;
 	--r-heading4-size: 1em;
 	--r-code-font: monospace;
-	--r-link-color: #bc94bb;
+	--r-link-color: #730071;
 	--r-link-color-dark: #410040;
 	--r-link-color-hover: #e000dd;
 	--r-selection-background-color: #d33682;
@@ -470,4 +470,8 @@ hr {
 
 .w-100 {
 	width: 100%;
+}
+
+.r-overlay-content img {
+	background-color: white;
 }

@@ -9,25 +9,23 @@ Note: In many ways, their sound is familiar, even traditional: guitar distortion
 
 --
 
-<!-- .slide: data-background-color="black" -->
-
-<video src="media/angine-fabienk-n.mp4" controls style="width:100%;max-height:85vh;object-fit:contain"></video>
+<!-- .slide: data-background-video="media/angine-fabienk-n.mp4" -->
 
 --
 
-![Angine de Poitrine performing](img/adp-full.png)
+<!-- .slide: data-background-image="img/adp-full.png" -->
 
 Note: Angine de Poitrine is a case study in affordances, both musical and non-musical. Visuals: everything covered in polka-dots, even the drum set draped in a sheet. Anonymity, difficulty seeing.
 
 --
 
-![Khn's double-neck guitar](img/khn-guitar.png)
+<!-- .slide: data-background-image="img/khn-guitar.png" -->
 
 Note: Guitar: double-necked, allows guitarist to quickly swap instruments during the songs. Microtonal! 24tet. More pitches, though not limitless. Extra frets and weight also make the instrument more difficult to play.
 
 --
 
-![Looping setup](img/adp-looping.png)
+<!-- .slide: data-background-image="img/adp-looping.png" -->
 
 Note: Similar to the 909 workout, full texture is enabled through looping, which the guitarist controls with his feet. The bare feet probably help compensate for reduced vision from the mask.
 
@@ -73,19 +71,9 @@ Source: Ottavioli (2026) <!-- .element: style="text-align:right;"  -->
 
 --
 
-<!-- .slide: data-background-color="#fbdac1" -->
-
 ## Angine de Poitrine
 
 ### Loop-based affordances
-
-- Loop pedals afford their complex textures
-- Compositions are then tethered to the looping patterns—could feel boring
-- **Metric recontextualization** via live drumming combats this
-
---
-
-## Loop-based affordances in "Fabienk"
 
 <audio src="media/angine-fabienk-intro-n.wav" controls></audio>
 
@@ -93,7 +81,9 @@ Note: This is in 7. Listen and find what you think is the downbeat. When I signa
 
 --
 
-## Loop-based affordances in "Fabienk"
+## Angine de Poitrine
+
+### Loop-based affordances
 
 ![Fabienk opening section notation](img/fabienk-notation-1.png)
 
@@ -101,7 +91,9 @@ Note: This is in 7. Listen and find what you think is the downbeat. When I signa
 
 --
 
-## Loop-based affordances in "Fabienk"
+## Angine de Poitrine
+
+### Loop-based affordances
 
 ![Fabienk second section notation](img/fabienk-notation-2.png)
 
@@ -111,7 +103,9 @@ Note: Ok but what happens next? High B now on beat 2 (upbeat in 7/4); backbeat p
 
 --
 
-## Loop-based affordances in "Fabienk"
+## Angine de Poitrine
+
+### Loop-based affordances
 
 ![Fabienk transition section notation](img/fabienk-notation-3.png)
 
@@ -119,9 +113,11 @@ Note: Ok but what happens next? High B now on beat 2 (upbeat in 7/4); backbeat p
 
 --
 
-## Loop-based affordances in "Fabienk"
+## Angine de Poitrine
 
-![Fabienk ending notation](img/fabienk-notation-4.png)
+### Loop-based affordances
+
+<p><img height="500px" src="img/fabienk-notation-4.png" alt="Fabienk ending notation"></p>
 
 <audio src="media/angine-fabienk-end-n.wav" controls></audio>
 
@@ -129,30 +125,12 @@ Note: The riff from earlier in the song gets reused at the end in a totally new 
 
 --
 
-<!-- .slide: data-background-color="black" -->
+<!-- .slide: data-background-color="#fbdac1" -->
 
-<video src="media/angine-mata-n.mp4" controls style="width:100%;max-height:85vh;object-fit:contain"></video>
+## Angine de Poitrine
 
---
+### Loop-based affordances
 
-## Loop-based affordances in "Mata Zyklek"
-
-Opening sounds like 4
-
-<audio src="media/angine-mata-intro-n.wav" controls></audio>
-
---
-
-## Loop-based affordances in "Mata Zyklek"
-
-![Mata Zyklek notation 1](img/mata-notation-1.png)
-
-<audio src="media/angine-mata-intro-2-n.wav" controls></audio>
-
---
-
-## Loop-based affordances in "Mata Zyklek"
-
-![Mata Zyklek notation 2](img/mata-notation-2.png)
-
-<audio src="media/angine-mata-intro-3-n.wav" controls></audio>
+- Loop pedals afford their complex textures
+- Compositions are then tethered to the looping patterns—could feel boring
+- Combining loops with live performance enables **recontextualizations** that generate musical interest
